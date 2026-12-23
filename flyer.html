@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>GCP25 — Gen AI ROI Stories</title>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Display:wght@700&display=swap" rel="stylesheet"/>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Google Sans',sans-serif;background:#f8faff;color:#1a1a2e}
+
+  /* ── header ── */
+  .hero{background:linear-gradient(135deg,#1a73e8 0%,#0d47a1 55%,#4285F4 100%);
+        padding:3rem 4rem 2.5rem;color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;right:-80px;top:-80px;width:420px;height:420px;
+                border-radius:50%;background:rgba(255,255,255,.06)}
+  .hero::after{content:'';position:absolute;right:60px;bottom:-60px;width:220px;height:220px;
+               border-radius:50%;background:rgba(255,255,255,.04)}
+  .hero-eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+                opacity:.75;margin-bottom:.6rem}
+  .hero h1{font-family:'Google Sans Display',sans-serif;font-size:3rem;font-weight:700;
+           line-height:1.1;margin-bottom:.8rem}
+  .hero h1 span{color:#ffd60a}
+  .hero-sub{font-size:1.05rem;opacity:.88;max-width:520px;line-height:1.6}
+  .hero-meta{display:flex;gap:2.5rem;margin-top:1.8rem}
+  .hero-stat{text-align:center}
+  .hero-stat .n{font-size:2.4rem;font-weight:700;line-height:1}
+  .hero-stat .l{font-size:.75rem;opacity:.75;text-transform:uppercase;letter-spacing:.08em;margin-top:.2rem}
+
+  /* ── chips ── */
+  .chip-row{display:flex;flex-wrap:wrap;gap:.5rem;padding:1.4rem 4rem;
+            background:#fff;border-bottom:1px solid #e8edf5}
+  .chip{padding:.3rem .9rem;border-radius:99px;font-size:.75rem;font-weight:600;
+        letter-spacing:.02em}
+
+  /* ── grid ── */
+  .section-title{font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+                 color:#5f6368;padding:1.6rem 4rem .6rem}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:#e8edf5;
+        margin:0 4rem 1.5rem;border-radius:12px;overflow:hidden}
+  .card{background:#fff;padding:1rem 1.1rem}
+  .card-co{font-size:.82rem;font-weight:700;color:#1a73e8;margin-bottom:.2rem}
+  .card-ind{font-size:.68rem;color:#9aa0a6;margin-bottom:.4rem}
+  .card-roi{font-size:.78rem;color:#202124;line-height:1.4}
+  .badge{display:inline-block;margin-top:.5rem;padding:2px 8px;border-radius:99px;
+         font-size:.65rem;font-weight:600}
+  .Cost-Reduction{background:#fce8e6;color:#c5221f}
+  .Productivity{background:#e6f4ea;color:#137333}
+  .Operational-Efficiency{background:#e8f0fe;color:#1557b0}
+  .Revenue-Growth{background:#fef7e0;color:#b06000}
+
+  /* ── highlight bar ── */
+  .highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+              padding:1rem 4rem 2rem;background:#fff;margin-top:1px}
+  .hl{background:#f8faff;border:1px solid #e8edf5;border-radius:10px;
+      padding:1rem 1.2rem;text-align:center}
+  .hl .n{font-size:1.8rem;font-weight:700;color:#1a73e8}
+  .hl .l{font-size:.72rem;color:#5f6368;margin-top:.2rem}
+
+  /* ── footer ── */
+  footer{background:#1a73e8;color:#fff;text-align:center;padding:1rem;
+         font-size:.75rem;opacity:.85}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Gen AI · Customer Success</div>
+  <h1>25 Proven <span>ROI Stories</span><br>Powered by Gen AI</h1>
+  <p class="hero-sub">Real companies. Real results. How global enterprises cut costs, boosted productivity, and unlocked new revenue with Generative AI.</p>
+  <div class="hero-meta">
+    <div class="hero-stat"><div class="n">25</div><div class="l">Stories</div></div>
+    <div class="hero-stat"><div class="n">21</div><div class="l">Industries</div></div>
+    <div class="hero-stat"><div class="n">4</div><div class="l">ROI Categories</div></div>
+    <div class="hero-stat"><div class="n">12+</div><div class="l">Countries</div></div>
+  </div>
+</div>
+
+<!-- INDUSTRY CHIPS -->
+<div class="chip-row">
+  <div class="chip" style="background:#e8f0fe;color:#1557b0">Automotive &amp; EV</div>
+  <div class="chip" style="background:#e8f0fe;color:#1557b0">Banking &amp; Finance</div>
+  <div class="chip" style="background:#fce8e6;color:#c5221f">Beauty &amp; Consumer Goods</div>
+  <div class="chip" style="background:#fce8e6;color:#c5221f">Customer Experience Tech</div>
+  <div class="chip" style="background:#e6f4ea;color:#137333">Data &amp; Analytics</div>
+  <div class="chip" style="background:#e6f4ea;color:#137333">Data Center &amp; Infra</div>
+  <div class="chip" style="background:#fef7e0;color:#b06000">E-Commerce &amp; Retail</div>
+  <div class="chip" style="background:#fef7e0;color:#b06000">Energy &amp; Utilities</div>
+  <div class="chip" style="background:#e8f0fe;color:#1557b0">Financial Services</div>
+  <div class="chip" style="background:#e8f0fe;color:#1557b0">Food &amp; Beverage</div>
+  <div class="chip" style="background:#fce8e6;color:#c5221f">Government &amp; Public Sector</div>
+  <div class="chip" style="background:#e6f4ea;color:#137333">Healthcare IT</div>
+  <div class="chip" style="background:#e6f4ea;color:#137333">Industrial &amp; Engineering</div>
+  <div class="chip" style="background:#fef7e0;color:#b06000">Manufacturing</div>
+  <div class="chip" style="background:#fef7e0;color:#b06000">Media &amp; Entertainment</div>
+  <div class="chip" style="background:#e8f0fe;color:#1557b0">Retail &amp; Home Improvement</div>
+  <div class="chip" style="background:#fce8e6;color:#c5221f">Sports &amp; Commerce</div>
+  <div class="chip" style="background:#e6f4ea;color:#137333">Telecommunications</div>
+</div>
+
+<!-- KEY HIGHLIGHTS -->
+<div class="section-title">Key Highlights</div>
+<div class="highlights">
+  <div class="hl"><div class="n">99%</div><div class="l">Audit cost reduction — AES Energy</div></div>
+  <div class="hl"><div class="n">$100M+</div><div class="l">Savings — General Mills</div></div>
+  <div class="hl"><div class="n">2× faster</div><div class="l">Underwriter productivity — UWM</div></div>
+  <div class="hl"><div class="n">7 hrs/wk</div><div class="l">Saved per employee — MEDITECH</div></div>
+</div>
+
+<!-- ALL 25 STORIES GRID -->
+<div class="section-title">All 25 Stories</div>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-co">AES</div>
+    <div class="card-ind">Energy &amp; Utilities</div>
+    <div class="card-roi">Audit costs reduced 99%, time cut from 14 days to 1 hour</div>
+    <span class="badge Cost-Reduction">Cost Reduction</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">General Mills</div>
+    <div class="card-ind">Food &amp; Beverage</div>
+    <div class="card-roi">Saves over $100 million</div>
+    <span class="badge Cost-Reduction">Cost Reduction</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Wayfair</div>
+    <div class="card-ind">E-Commerce &amp; Retail</div>
+    <div class="card-roi">Updates product attributes 4× faster</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">LiveX AI</div>
+    <div class="card-ind">Customer Experience</div>
+    <div class="card-roi">Customer support costs reduced by 85%</div>
+    <span class="badge Cost-Reduction">Cost Reduction</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Gordon Food Service</div>
+    <div class="card-ind">Food Distribution</div>
+    <div class="card-roi">170+ data sources unified; reduced costs, gained market share</div>
+    <span class="badge Operational-Efficiency">Ops Efficiency</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Mercer International</div>
+    <div class="card-ind">Manufacturing &amp; Forestry</div>
+    <div class="card-roi">75% reduction in content creation time and cost</div>
+    <span class="badge Cost-Reduction">Cost Reduction</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Mercado Libre</div>
+    <div class="card-ind">E-Commerce &amp; Retail</div>
+    <div class="card-roi">Millions in incremental revenue across 150M item catalog</div>
+    <span class="badge Revenue-Growth">Revenue Growth</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Commerzbank</div>
+    <div class="card-ind">Banking &amp; Finance</div>
+    <div class="card-roi">Administration time reduced by 66%</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">United Wholesale Mortgage</div>
+    <div class="card-ind">Financial Services</div>
+    <div class="card-roi">More than doubled underwriter productivity</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">The Home Depot</div>
+    <div class="card-ind">Retail &amp; Home Improvement</div>
+    <div class="card-roi">Query performance from hours/days to minutes/seconds</div>
+    <span class="badge Operational-Efficiency">Ops Efficiency</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Kraft Heinz</div>
+    <div class="card-ind">Food &amp; Beverage</div>
+    <div class="card-roi">Campaign creation from 8 weeks to 8 hours</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Dun &amp; Bradstreet</div>
+    <div class="card-ind">Data &amp; Analytics</div>
+    <div class="card-roi">Data publishing cut in half; response times +60%</div>
+    <span class="badge Operational-Efficiency">Ops Efficiency</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">DBS</div>
+    <div class="card-ind">Banking &amp; Finance</div>
+    <div class="card-roi">Customer call handling times reduced by 20%</div>
+    <span class="badge Operational-Efficiency">Ops Efficiency</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Nokia</div>
+    <div class="card-ind">Telecoms &amp; Technology</div>
+    <div class="card-roi">Faster app development with Gemini coding tool</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Deutsche Bank</div>
+    <div class="card-ind">Banking &amp; Finance</div>
+    <div class="card-roi">Research reports: hours/days to minutes</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">L'Oreal</div>
+    <div class="card-ind">Beauty &amp; Consumer Goods</div>
+    <div class="card-roi">Creative concept turnaround: weeks to days</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Honeywell</div>
+    <div class="card-ind">Industrial &amp; Engineering</div>
+    <div class="card-roi">Engineers deliver results up to 70% faster</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Nevada DETR</div>
+    <div class="card-ind">Government &amp; Public Sector</div>
+    <div class="card-roi">Benefit approvals 4× faster</div>
+    <span class="badge Operational-Efficiency">Ops Efficiency</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">MEDITECH</div>
+    <div class="card-ind">Healthcare IT</div>
+    <div class="card-roi">7 hours saved per employee per week</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Globo</div>
+    <div class="card-ind">Media &amp; Entertainment</div>
+    <div class="card-roi">Doubled click-through-play rate on streaming</div>
+    <span class="badge Revenue-Growth">Revenue Growth</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Vertiv</div>
+    <div class="card-ind">Data Center &amp; Infra</div>
+    <div class="card-roi">22× more log data, 3× events detected, 50% faster investigations</div>
+    <span class="badge Operational-Efficiency">Ops Efficiency</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Fanatics</div>
+    <div class="card-ind">Sports &amp; Commerce</div>
+    <div class="card-roi">Intelligent search understanding fan preferences at scale</div>
+    <span class="badge Revenue-Growth">Revenue Growth</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Globe Telecom</div>
+    <div class="card-ind">Telecommunications</div>
+    <div class="card-roi">97% employee satisfaction with Gemini results</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Etsy</div>
+    <div class="card-ind">E-Commerce &amp; Marketplace</div>
+    <div class="card-roi">Customer insight analysis: 2-4 hrs to 5-6 mins</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+  <div class="card">
+    <div class="card-co">Rivian</div>
+    <div class="card-ind">Automotive &amp; EV</div>
+    <div class="card-roi">Technical docs to creative planning in minutes; fewer hours of meetings</div>
+    <span class="badge Productivity">Productivity</span>
+  </div>
+
+</div>
+
+<footer>GCP25 · Gen AI ROI Stories · 25 companies · 21 industries · 4 ROI categories &nbsp;|&nbsp; http://localhost:8529</footer>
+
+</body>
+</html>

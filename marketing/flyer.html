@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gen AI ROI Intelligence Platform — Investor Flyer</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@300;400;500;700;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Google Sans', 'Segoe UI', sans-serif;
+    background: #f8f9fa;
+    color: #202124;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px;
+  }
+
+  .page {
+    width: 794px;         /* A4 width at 96dpi */
+    background: white;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: linear-gradient(135deg, #0d47a1 0%, #1a73e8 60%, #4285F4 100%);
+    padding: 40px 44px 32px;
+    color: white;
+    position: relative;
+  }
+  .header-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .header h1 {
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+  .header h1 span { color: #FBBC04; }
+  .header p {
+    font-size: 13.5px;
+    opacity: 0.88;
+    max-width: 540px;
+    line-height: 1.6;
+  }
+  .header-tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+  }
+  .tag {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  /* ── METRICS STRIP ── */
+  .metrics-strip {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    border-bottom: 2px solid #E8F0FE;
+  }
+  .metric {
+    padding: 18px 12px;
+    text-align: center;
+    border-right: 1px solid #E8F0FE;
+  }
+  .metric:last-child { border-right: none; }
+  .metric .val { font-size: 22px; font-weight: 900; color: #1a73e8; }
+  .metric .lbl { font-size: 10px; color: #666; margin-top: 3px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+  /* ── BODY ── */
+  .body { padding: 28px 44px; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+
+  .section-label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #1a73e8;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #E8F0FE;
+  }
+
+  /* ROI cards */
+  .roi-card {
+    border: 1px solid #E8F0FE;
+    border-top: 3px solid #1a73e8;
+    border-radius: 8px;
+    padding: 14px;
+  }
+  .roi-card .company { font-size: 12px; font-weight: 700; color: #202124; }
+  .roi-card .industry { font-size: 10px; color: #888; margin-bottom: 6px; }
+  .roi-card .roi { font-size: 18px; font-weight: 900; color: #1a73e8; line-height: 1.1; }
+  .roi-card .detail { font-size: 10.5px; color: #555; margin-top: 5px; line-height: 1.4; }
+
+  /* Competitor table */
+  .comp-table { width: 100%; border-collapse: collapse; font-size: 11px; margin-bottom: 24px; }
+  .comp-table th {
+    background: #0d47a1;
+    color: white;
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .comp-table td { padding: 8px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  .comp-table tr:nth-child(even) td { background: #f8f9fa; }
+  .comp-table tr.us td { background: #E8F5E9 !important; }
+  .comp-table .check { color: #34A853; font-weight: 700; }
+  .comp-table .cross  { color: #EA4335; }
+  .comp-table .partial { color: #FBBC04; font-weight: 700; }
+  .us-label { background: #34A853; color: white; font-size: 9px; padding: 2px 6px; border-radius: 3px; font-weight: 700; }
+
+  /* Differentiators */
+  .diff-card {
+    background: linear-gradient(135deg, #E8F0FE, #f8f9ff);
+    border: 1px solid #c5d8fd;
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+  }
+  .diff-card .icon { font-size: 22px; margin-bottom: 6px; }
+  .diff-card .title { font-size: 11px; font-weight: 700; color: #0d47a1; margin-bottom: 4px; }
+  .diff-card .desc { font-size: 10px; color: #555; line-height: 1.4; }
+
+  /* Pipeline types */
+  .pipe-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px; }
+  .pipe-tag {
+    background: #f1f3f4;
+    border: 1px solid #dadce0;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 10px;
+    font-weight: 600;
+    color: #3c4043;
+  }
+
+  /* CTA */
+  .cta {
+    background: linear-gradient(135deg, #0d47a1, #1a73e8);
+    color: white;
+    border-radius: 8px;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .cta .left h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  .cta .left p  { font-size: 11px; opacity: 0.85; }
+  .cta .right   { font-size: 11px; opacity: 0.9; text-align: right; line-height: 1.6; }
+
+  /* Quote */
+  .quote {
+    background: #FFF8E1;
+    border-left: 4px solid #FBBC04;
+    border-radius: 0 6px 6px 0;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 11.5px;
+    color: #333;
+    font-style: italic;
+    line-height: 1.6;
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .page { box-shadow: none; border-radius: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-badge">Investor Brief · 2026</div>
+    <h1>Gen AI ROI<br><span>Intelligence Platform</span></h1>
+    <p>The world's first cloud-agnostic, LLM-agnostic intelligence platform that maps verified enterprise AI ROI across industries — turning published customer evidence into interactive, queryable insight for investors and enterprise buyers.</p>
+    <div class="header-tags">
+      <span class="tag">☁️ Cloud Agnostic</span>
+      <span class="tag">🤖 LLM Agnostic</span>
+      <span class="tag">🌍 10 Languages</span>
+      <span class="tag">🔍 BM25 + ChromaDB RAG</span>
+      <span class="tag">🚀 Agentic Pipeline Generator</span>
+    </div>
+  </div>
+
+  <!-- METRICS STRIP -->
+  <div class="metrics-strip">
+    <div class="metric"><div class="val">25</div><div class="lbl">Verified ROI Stories</div></div>
+    <div class="metric"><div class="val">21</div><div class="lbl">Industries Covered</div></div>
+    <div class="metric"><div class="val">$100M+</div><div class="lbl">Top Single Saving</div></div>
+    <div class="metric"><div class="val">99%</div><div class="lbl">Top Cost Reduction</div></div>
+    <div class="metric"><div class="val">1,302</div><div class="lbl">Use Cases (Roadmap)</div></div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- QUOTE -->
+    <div class="quote">
+      "88% of agentic AI early adopters are now seeing a positive ROI on gen AI." — Google Cloud ROI of AI 2025 Report. The question is no longer <em>if</em> AI delivers ROI — it's <em>where</em>, <em>how much</em>, and <em>which stack</em>.
+    </div>
+
+    <!-- TOP ROI PROOF POINTS -->
+    <div class="section-label">📈 Verified ROI Proof Points</div>
+    <div class="three-col">
+      <div class="roi-card">
+        <div class="company">AES</div><div class="industry">Energy &amp; Utilities · USA</div>
+        <div class="roi">99% cost cut</div>
+        <div class="detail">Safety audits: 14 days → 1 hour using Vertex AI agentic pipeline</div>
+      </div>
+      <div class="roi-card">
+        <div class="company">General Mills</div><div class="industry">Food &amp; Beverage · USA</div>
+        <div class="roi">$100M+ saved</div>
+        <div class="detail">Enterprise AI knowledge access via BigQuery + Vertex AI</div>
+      </div>
+      <div class="roi-card">
+        <div class="company">Kraft Heinz</div><div class="industry">Consumer Goods · USA</div>
+        <div class="roi">42× faster</div>
+        <div class="detail">Campaign creation: 8 weeks → 8 hours with Gemini</div>
+      </div>
+      <div class="roi-card">
+        <div class="company">Etsy</div><div class="industry">E-Commerce · USA</div>
+        <div class="roi">25× faster</div>
+        <div class="detail">Customer insight analysis: 2–4 hrs → 5–6 mins, 100% adoption</div>
+      </div>
+      <div class="roi-card">
+        <div class="company">Vertiv</div><div class="industry">Infrastructure · USA</div>
+        <div class="roi">22× log data</div>
+        <div class="detail">SecOps: 3× events detected, investigations 50% faster</div>
+      </div>
+      <div class="roi-card">
+        <div class="company">United Wholesale Mortgage</div><div class="industry">FinServ · USA</div>
+        <div class="roi">2× productivity</div>
+        <div class="detail">Underwriter output doubled in 9 months across 50K+ brokers</div>
+      </div>
+    </div>
+
+    <!-- COMPETITIVE LANDSCAPE -->
+    <div class="section-label">⚔️ Competitive Landscape</div>
+    <table class="comp-table">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Cloud Agnostic</th>
+          <th>LLM Agnostic</th>
+          <th>Live RAG Search</th>
+          <th>Pipeline Generator</th>
+          <th>Multilingual</th>
+          <th>Free / Open</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="us">
+          <td><strong>Gen AI ROI Platform</strong> <span class="us-label">US</span></td>
+          <td class="check">✔ Yes</td>
+          <td class="check">✔ Yes</td>
+          <td class="check">✔ BM25 + ChromaDB</td>
+          <td class="check">✔ 10 types</td>
+          <td class="check">✔ 10 languages</td>
+          <td class="check">✔ Open</td>
+        </tr>
+        <tr>
+          <td>Gartner / Forrester Reports</td>
+          <td class="partial">~ Partial</td>
+          <td class="cross">✗ No</td>
+          <td class="cross">✗ Static PDF</td>
+          <td class="cross">✗ No</td>
+          <td class="cross">✗ English only</td>
+          <td class="cross">✗ $10K–$50K</td>
+        </tr>
+        <tr>
+          <td>GCP / AWS / Azure ROI Calculators</td>
+          <td class="cross">✗ Vendor-locked</td>
+          <td class="cross">✗ Vendor-locked</td>
+          <td class="cross">✗ No</td>
+          <td class="cross">✗ No</td>
+          <td class="cross">✗ Limited</td>
+          <td class="partial">~ Free (vendor tool)</td>
+        </tr>
+        <tr>
+          <td>Tableau / Power BI Dashboards</td>
+          <td class="check">✔ Yes</td>
+          <td class="cross">✗ No</td>
+          <td class="cross">✗ No</td>
+          <td class="cross">✗ No</td>
+          <td class="partial">~ Limited</td>
+          <td class="cross">✗ $70+/user/mo</td>
+        </tr>
+        <tr>
+          <td>ChatGPT / Perplexity (manual search)</td>
+          <td class="check">✔ Yes</td>
+          <td class="partial">~ Partial</td>
+          <td class="partial">~ Unverified</td>
+          <td class="cross">✗ No</td>
+          <td class="check">✔ Yes</td>
+          <td class="partial">~ Freemium</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- HOW WE'RE DIFFERENT -->
+    <div class="section-label">💡 How We're Different</div>
+    <div class="three-col">
+      <div class="diff-card">
+        <div class="icon">☁️</div>
+        <div class="title">Cloud Agnostic</div>
+        <div class="desc">Covers GCP, AWS, Azure and open-source deployments. No vendor allegiance — pure ROI evidence.</div>
+      </div>
+      <div class="diff-card">
+        <div class="icon">🤖</div>
+        <div class="title">LLM Agnostic</div>
+        <div class="desc">Pipeline engine runs on Gemini, Claude, GPT-4, Mistral or any self-hosted model. Swap the LLM, keep the platform.</div>
+      </div>
+      <div class="diff-card">
+        <div class="icon">🔍</div>
+        <div class="title">Live Hybrid RAG</div>
+        <div class="desc">BM25 keyword search + ChromaDB semantic search fused with Reciprocal Rank Fusion — not static reports.</div>
+      </div>
+      <div class="diff-card">
+        <div class="icon">🚀</div>
+        <div class="title">Pipeline Generator</div>
+        <div class="desc">Select any use case, get the full agentic architecture diagram + live demo output in seconds.</div>
+      </div>
+      <div class="diff-card">
+        <div class="icon">🌍</div>
+        <div class="title">10 Languages</div>
+        <div class="desc">Research chatbot in English, Spanish, French, German, Portuguese, Japanese, Chinese, Hindi, Arabic, Italian.</div>
+      </div>
+      <div class="diff-card">
+        <div class="icon">📡</div>
+        <div class="title">Scales to 1,302+</div>
+        <div class="desc">Roadmap ingests GCP's full 1,302 published use cases, then AWS and Azure evidence — the definitive AI ROI map.</div>
+      </div>
+    </div>
+
+    <!-- PIPELINE TYPES -->
+    <div class="section-label">⚙️ Pipeline Types Supported</div>
+    <div class="pipe-grid">
+      <span class="pipe-tag">🧠 NLP / RAG</span>
+      <span class="pipe-tag">🤖 Agentic Orchestration</span>
+      <span class="pipe-tag">🔍 AI-Powered Search</span>
+      <span class="pipe-tag">📊 Data Analytics</span>
+      <span class="pipe-tag">💬 Conversational AI</span>
+      <span class="pipe-tag">🎬 Generative Media</span>
+      <span class="pipe-tag">⌨️ Code Generation</span>
+      <span class="pipe-tag">📄 Workspace AI</span>
+      <span class="pipe-tag">🎯 Recommender Engine</span>
+      <span class="pipe-tag">🔒 Security Operations</span>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+      <div class="left">
+        <h3>Ready to Demo · http://localhost:8529</h3>
+        <p>Live platform · 25 verified stories · BM25 + ChromaDB RAG · 10 pipeline types · 10 languages</p>
+      </div>
+      <div class="right">
+        Cloud Agnostic &nbsp;·&nbsp; LLM Agnostic<br>
+        Open Architecture &nbsp;·&nbsp; Investor Ready<br>
+        <strong>Roadmap: 1,302 use cases across 3 clouds</strong>
+      </div>
+    </div>
+
+  </div><!-- /body -->
+</div><!-- /page -->
+</body>
+</html>
